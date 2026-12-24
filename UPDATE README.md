@@ -64,6 +64,9 @@ The application provides a console-based menu with the following options:
 - Exit
 
 A screenshot of the running application can be added here.
+## Screenshot
+
+![Smart Library Management System](screenshot.png)
 
 ---
 
